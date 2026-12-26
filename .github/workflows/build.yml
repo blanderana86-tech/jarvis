@@ -17,5 +17,4 @@ jobs:
         with:
           name: atlas-apk
           path: atlas/app/build/outputs/apk/debug/app-debug.apk
-      - run: unzip -o "atlas-source!.zip"
       
